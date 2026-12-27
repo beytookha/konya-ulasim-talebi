@@ -4,7 +4,7 @@
 
 **Soru:** Konya'da toplu taşıma talebi hangi hatta, hangi saatte yoğunlaşıyor ve bir hafta sonrası ne kadar isabetle tahmin edilebilir?
 
-> Proje geliştirme aşamasında. Şu an veri indirme ve temizleme adımları hazır.
+> Proje geliştirme aşamasında. Şu an veri indirme, temizleme ve takvim adımları hazır.
 
 ## Çalıştırma
 
@@ -16,6 +16,7 @@ source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 python -m konya.indir
 python -m konya.temizle
+python -m konya.takvim
 pytest
 ```
 
