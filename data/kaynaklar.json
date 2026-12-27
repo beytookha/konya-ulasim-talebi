@@ -1,0 +1,58 @@
+[
+  {
+    "yil": 2019,
+    "dosya": "2019.csv",
+    "url": "https://acikveri.konya.bel.tr/dataset/cbfa36d7-1d65-4c45-a826-a057d0b9f89c/resource/b40fb0b1-f4d2-4bb5-9b93-91749faf4e1d/download/3_202106_elkartbinis2019.csv",
+    "bayt": 20281382,
+    "satir": 886722,
+    "sha256": "5bad7cd059066c2bb70d399780f780971b7ea773e8b36904ca5a3b70c14a8ab1"
+  },
+  {
+    "yil": 2020,
+    "dosya": "2020.csv",
+    "url": "https://acikveri.konya.bel.tr/dataset/cbfa36d7-1d65-4c45-a826-a057d0b9f89c/resource/239eba02-a6a5-485f-8b7d-9bd6791309b0/download/3_202106_elkartbinis2020.csv",
+    "bayt": 15297732,
+    "satir": 675382,
+    "sha256": "435aa9223f9a9d31ed47293491fe258f540f80d2535bd19584544664eda67003"
+  },
+  {
+    "yil": 2021,
+    "dosya": "2021.csv",
+    "url": "https://acikveri.konya.bel.tr/dataset/cbfa36d7-1d65-4c45-a826-a057d0b9f89c/resource/7b9f9a1a-3cbb-4abe-9169-cb886022dc1f/download/elkartbinis2021.csv",
+    "bayt": 15445935,
+    "satir": 680486,
+    "sha256": "85da02dde70fcd2df1fbf9aff0369c66dccf442e068e88292eae69b9cf53ef4d"
+  },
+  {
+    "yil": 2022,
+    "dosya": "2022.csv",
+    "url": "https://acikveri.konya.bel.tr/dataset/cbfa36d7-1d65-4c45-a826-a057d0b9f89c/resource/704ac17d-1adb-44bd-9deb-9cc5c3efd59f/download/elkartbinis2022.csv",
+    "bayt": 18231826,
+    "satir": 793958,
+    "sha256": "156dae048b0f916e6bc5c5ce3803cd996d50ff4061eb35f3bbe66d063196f42e"
+  },
+  {
+    "yil": 2023,
+    "dosya": "2023.csv",
+    "url": "https://acikveri.konya.bel.tr/dataset/cbfa36d7-1d65-4c45-a826-a057d0b9f89c/resource/7b4e0968-8c63-4df8-b5ad-cd456704f4d3/download/2023_elkartbinis.csv",
+    "bayt": 19455802,
+    "satir": 846490,
+    "sha256": "5c07a4f936e1e4567b2b5bc515c84d5c008d931cd927f12b9a64d88857b4afee"
+  },
+  {
+    "yil": 2024,
+    "dosya": "2024.csv",
+    "url": "https://acikveri.konya.bel.tr/dataset/cbfa36d7-1d65-4c45-a826-a057d0b9f89c/resource/d1fccb58-e2a5-497d-b9ba-5a4aaf9e482a/download/konyakartbinis2024.csv",
+    "bayt": 20176499,
+    "satir": 888994,
+    "sha256": "81eafbae61aec1fb5f3259186fda7e66eeff8770bb2df7ab7c550744a7bb6adc"
+  },
+  {
+    "yil": 2025,
+    "dosya": "2025.csv",
+    "url": "https://acikveri.konya.bel.tr/dataset/cbfa36d7-1d65-4c45-a826-a057d0b9f89c/resource/d5d0431c-b123-42a8-9f91-3e796dcb9316/download/konyakartbinis2025.csv",
+    "bayt": 20182483,
+    "satir": 877855,
+    "sha256": "734026dcb1db8e48dc18518a65c211bd5f05d15012f70fc03175bac5c5e2767b"
+  }
+]
