@@ -47,6 +47,23 @@ def test_gecen_hafta_dogru_satiri_alir():
         tahmin_verisi.gecikme(t, 1)
 
 
+def test_takvimli_kural_okul_durumuna_bakar_ve_tatilde_pazari_alir():
+    binis, saatler = ornek(70)
+    t = tahmin_verisi.tablo(binis, saatler, [1], "2024-01-01", "2024-03-10")
+    takvim = pd.DataFrame({"tarih": pd.date_range("2024-01-01", "2024-03-10"),
+                           "okul": "acik", "ramazan": False, "resmi_tatil": False})
+    hedef, ara_tatil = pd.Timestamp("2024-03-06"), pd.Timestamp("2024-02-28")
+    takvim.loc[takvim["tarih"] == ara_tatil, "okul"] = "tatil"
+    satir = (t["tarih"] == hedef) & (t["saat"] == 0)
+    deger = t[t["saat"] == 0].set_index("tarih")["binis"]
+
+    beklenen = deger[[hedef - pd.Timedelta(weeks=k) for k in (2, 3, 4, 5)]].median()
+    assert kiyas.takvimli_kural(t, takvim)[satir].iloc[0] == beklenen
+
+    takvim.loc[takvim["tarih"] == hedef, "resmi_tatil"] = True
+    assert kiyas.takvimli_kural(t, takvim)[satir].iloc[0] == deger["2024-02-25"]
+
+
 def test_olculer():
     s = olc(pd.Series([10, 0, 30]), pd.Series([8, 2, 36]))
     assert s["WAPE %"] == pytest.approx(25)
