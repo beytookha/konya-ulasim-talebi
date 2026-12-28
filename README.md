@@ -4,7 +4,16 @@
 
 **Soru:** Konya'da toplu taşıma talebi hangi hatta, hangi saatte yoğunlaşıyor ve bir hafta sonrası ne kadar isabetle tahmin edilebilir?
 
-> Proje geliştirme aşamasında. Şu an veri indirme, temizleme ve takvim adımları hazır.
+> Proje geliştirme aşamasında. Şu an veri indirme, temizleme, takvim ve keşif analizi adımları hazır.
+
+## Öne çıkan bulgular
+
+Ayrıntı ve grafikler: [keşif analizi](notebooks/01_kesif_analizi.ipynb)
+
+- Hafta içi en yoğun saatler 07:00 ve 16:00 çevresi.
+- Okul açıkken tipik hafta içi binişi tatil günlerinden %37-47 yüksek (2022-2025).
+- Ramazan'da iftar saatine denk gelen 19:00 binişi %63-77 düşük.
+- 150 numaralı tramvay hattı tek başına ağın yaklaşık dörtte birini taşıyor (2025, tipik hafta içi).
 
 ## Çalıştırma
 
@@ -19,6 +28,8 @@ python -m konya.temizle
 python -m konya.takvim
 pytest
 ```
+
+Not defterini açmak için: `pip install -e ".[analiz]"` ve `jupyter lab notebooks/`.
 
 ## Verinin sınırları
 

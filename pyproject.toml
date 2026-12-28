@@ -11,6 +11,7 @@ dependencies = ["pandas>=2.2", "pyarrow>=15"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+analiz = ["matplotlib>=3.8", "jupyterlab>=4"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
