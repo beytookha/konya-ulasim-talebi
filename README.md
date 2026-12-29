@@ -2,9 +2,13 @@
 
 *Hourly public-transit demand analysis and week-ahead forecasting for Konya, Türkiye, using 2019-2025 smart-card boarding data.*
 
+**English summary:** Seven years of open data are cleaned and joined with a holiday and school calendar. A LightGBM model forecasts hourly boardings one week ahead for the 20 lines that were busiest in 2023: 14.0% WAPE on the 2025 test year, against 17.5% for a calendar-blind baseline and 14.6% for a simple calendar-aware rule, so most of the gain comes from knowing the calendar. A Streamlit panel covers all lines. The rest of this document is in Turkish.
+
 **Soru:** Konya'da toplu taşıma talebi hangi hatta, hangi saatte yoğunlaşıyor ve bir hafta sonrası ne kadar isabetle tahmin edilebilir?
 
-> Proje geliştirme aşamasında. Şu an veri indirme, temizleme, takvim, keşif analizi, kıyas noktası, tahmin modeli, hata analizi ve panel adımları hazır.
+![Panel: hat 150 için saatlik yoğunluk](docs/panel.png)
+
+**Kısa cevap:** Hafta içi talep sabah 07:00 ve öğleden sonra 16:00 çevresinde toplanıyor, ağın yaklaşık dörtte biri tek bir tramvay hattında. 2023'ün en yoğun 20 hattı için bir hafta sonrasının saatlik binişi 2025'te %14,0 hatayla (WAPE) tahmin edildi; kazancın çoğu takvim bilgisinden geliyor.
 
 ## Öne çıkan bulgular
 
@@ -89,4 +93,15 @@ Veri, hat ve saat bazında Konyakart biniş sayısıdır. Durak, araç doluluğu
 
 Ücretsiz günler, saat kayması gibi sorunlar silinmez, işaretlenir: [data/README.md](data/README.md)
 
-Kaynak ve lisans: [data/README.md](data/README.md)
+Kaynak: Konya Büyükşehir Belediyesi Açık Veri Portalı, CC BY 4.0. Ayrıntı yine [data/README.md](data/README.md) içinde.
+
+## Proje yapısı
+
+```text
+src/konya/   indirme, temizleme, takvim, özellikler, model, hata analizi
+app/         Streamlit paneli
+notebooks/   keşif ve hata analizi
+raporlar/    skor tabloları
+data/        takvim kaynakları ve panelin özet tabloları
+tests/       testler
+```
