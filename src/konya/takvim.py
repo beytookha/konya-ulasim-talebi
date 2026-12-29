@@ -2,8 +2,9 @@
 
 Kullanım:  python -m konya.takvim [--hedef data/processed]
 
-Bu bilgilerin tamamı aylar öncesinden bilinir; tahmin modeline girdi olarak
-verilmesi veri sızıntısı oluşturmaz.
+Bu bilgiler neredeyse her zaman aylar öncesinden bilinir ve tahmin modeline girdi
+olarak verilebilir. Bilinen istisna: Şubat 2023'te deprem sonrası okulların açılışı
+son anda ertelendi.
 """
 
 import argparse

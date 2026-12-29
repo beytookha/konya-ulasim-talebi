@@ -2,6 +2,8 @@ kapsam,yöntem,saat sayısı,WAPE %,MAE,MAPE %
 tüm saatler,geçen hafta aynı saat,175680,17.99,70.15,118.14
 tüm saatler,son 4 haftanın ortalaması,175680,18.25,71.17,112.03
 tüm saatler,son 4 haftanın ortancası,175680,17.66,68.87,111.72
+tüm saatler,takvimli kural,175680,14.34,55.91,72.42
 sorunlu saatler hariç,geçen hafta aynı saat,173160,16.64,65.74,29.4
 sorunlu saatler hariç,son 4 haftanın ortalaması,173160,16.98,67.07,28.18
 sorunlu saatler hariç,son 4 haftanın ortancası,173160,16.39,64.76,27.78
+sorunlu saatler hariç,takvimli kural,173160,13.64,53.88,22.59

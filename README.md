@@ -4,7 +4,7 @@
 
 **Soru:** Konya'da toplu taşıma talebi hangi hatta, hangi saatte yoğunlaşıyor ve bir hafta sonrası ne kadar isabetle tahmin edilebilir?
 
-> Proje geliştirme aşamasında. Şu an veri indirme, temizleme, takvim, keşif analizi ve kıyas noktası adımları hazır.
+> Proje geliştirme aşamasında. Şu an veri indirme, temizleme, takvim, keşif analizi, kıyas noktası ve tahmin modeli adımları hazır.
 
 ## Öne çıkan bulgular
 
@@ -25,7 +25,26 @@ Görev: en yoğun 20 hat (2023'e göre seçildi) için saatlik binişi bir hafta
 | Son 4 haftanın ortalaması | %18,3 | %17,0 |
 | Son 4 haftanın ortancası | **%17,7** | **%16,4** |
 
-Basit yöntemler tatil ve bayram günlerinde çöküyor (WAPE %144-153), çünkü takvimi bilmiyorlar. Test yılı 2025 henüz kullanılmadı. Ayrıntı: `raporlar/kiyas_2024.csv`.
+Basit yöntemler tatil ve bayram günlerinde çöküyor (WAPE %144-153), çünkü takvimi bilmiyorlar. Ayrıntı: `raporlar/kiyas_2024.csv`.
+
+## Tahmin modeli: 2025 test sonucu
+
+LightGBM, son 4 haftanın ortancasından sapmayı tahmin eder. 2022-2023 ile eğitildi, ayarlar 2024 üzerinde seçildi. 2025 eğitimde ve ayarda kullanılmadı (keşif analizindeki özetlerde 2025 verisi de vardır).
+
+| WAPE, 2025 | Tüm saatler | Sorunlu saatler hariç |
+|---|---|---|
+| Son 4 haftanın ortancası | %17,5 | %15,9 |
+| Takvimli kural | %14,6 | %13,6 |
+| **Model** | **%14,0** | **%12,9** |
+
+Dürüst okuma:
+
+- Model, takvimsiz basit yönteme göre hatayı yaklaşık beşte bir azaltıyor; takvimi de kullanan basit kurala göre kazanç küçük (yaklaşık %4-5).
+- 2024'te fark daha büyüktü (%12,1'e karşı %14,3). Ayarlar o yıla göre seçildiği için 2024 sonucu iyimserdi.
+- 20 hattın 17'sinde model takvimli kuraldan iyi. 14, 44 ve 140 numaralı hatlarda daha kötü; 14 ve 44'te fark büyük.
+- Resmî tatil ve bayramda ikisi de zayıf (yaklaşık %35).
+
+Ayrıntı: `raporlar/model_2025.csv` ve `raporlar/model_hat_2025.csv`.
 
 ## Çalıştırma
 
@@ -39,6 +58,8 @@ python -m konya.indir
 python -m konya.temizle
 python -m konya.takvim
 python -m konya.kiyas
+python -m konya.model          # 2024 üzerinde
+python -m konya.model --test   # 2025 testi
 pytest
 ```
 

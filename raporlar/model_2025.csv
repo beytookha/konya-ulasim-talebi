@@ -1,0 +1,26 @@
+kapsam,yöntem,saat sayısı,WAPE %,MAE,MAPE %
+tüm saatler,geçen hafta aynı saat,175200,18.64,65.48,184.75
+tüm saatler,son 4 haftanın ortalaması,175200,18.28,64.21,177.3
+tüm saatler,son 4 haftanın ortancası,175200,17.53,61.57,177.23
+tüm saatler,takvimli kural,175200,14.62,51.36,117.48
+tüm saatler,model,175200,13.99,49.16,125.54
+sorunlu saatler hariç,geçen hafta aynı saat,172680,16.96,60.46,28.08
+sorunlu saatler hariç,son 4 haftanın ortalaması,172680,16.64,59.31,25.45
+sorunlu saatler hariç,son 4 haftanın ortancası,172680,15.89,56.63,24.98
+sorunlu saatler hariç,takvimli kural,172680,13.57,48.37,22.23
+sorunlu saatler hariç,model,172680,12.92,46.06,21.48
+okul günleri,geçen hafta aynı saat,116640,16.0,62.74,26.29
+okul günleri,son 4 haftanın ortalaması,116640,15.65,61.36,24.01
+okul günleri,son 4 haftanın ortancası,116640,14.6,57.25,23.13
+okul günleri,takvimli kural,116640,12.5,49.04,21.39
+okul günleri,model,116640,12.29,48.2,21.0
+okul tatili,geçen hafta aynı saat,51840,16.68,47.65,24.97
+okul tatili,son 4 haftanın ortalaması,51840,16.56,47.32,22.1
+okul tatili,son 4 haftanın ortancası,51840,16.42,46.91,21.96
+okul tatili,takvimli kural,51840,15.44,44.12,21.51
+okul tatili,model,51840,13.39,38.26,20.02
+resmî tatil ve bayram,geçen hafta aynı saat,4200,65.82,155.17,115.95
+resmî tatil ve bayram,son 4 haftanın ortalaması,4200,63.74,150.27,107.14
+resmî tatil ve bayram,son 4 haftanın ortancası,4200,67.68,159.56,113.31
+resmî tatil ve bayram,takvimli kural,4200,34.97,82.45,54.22
+resmî tatil ve bayram,model,4200,35.13,82.82,52.81
