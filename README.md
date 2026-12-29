@@ -105,3 +105,7 @@ raporlar/    skor tabloları
 data/        takvim kaynakları ve panelin özet tabloları
 tests/       testler
 ```
+
+## Lisans
+
+Kod [MIT](LICENSE) lisanslıdır. Veri ve ondan üretilen tablolar Konya Büyükşehir Belediyesi Açık Veri Portalı kaynaklıdır (CC BY 4.0).
