@@ -4,7 +4,7 @@
 
 **Soru:** Konya'da toplu taşıma talebi hangi hatta, hangi saatte yoğunlaşıyor ve bir hafta sonrası ne kadar isabetle tahmin edilebilir?
 
-> Proje geliştirme aşamasında. Şu an veri indirme, temizleme, takvim, keşif analizi, kıyas noktası, tahmin modeli ve hata analizi adımları hazır.
+> Proje geliştirme aşamasında. Şu an veri indirme, temizleme, takvim, keşif analizi, kıyas noktası, tahmin modeli, hata analizi ve panel adımları hazır.
 
 ## Öne çıkan bulgular
 
@@ -54,6 +54,15 @@ Ayrıntı: `raporlar/model_2025.csv` ve `raporlar/model_hat_2025.csv`.
 - En kötü günlerin çoğu bayram çevresi ve bayram sonrası ara tatil; model bu günlerde fazla tahmin ediyor.
 - Aylar içinde en zoru Haziran.
 
+## Panel
+
+Genel bakış ve üç hat grubu (2025 binişine göre en yoğun 20, 21-100, kalanı). Ham veri indirmeden açılır:
+
+```bash
+pip install -e ".[panel]"
+streamlit run app/panel.py
+```
+
 ## Çalıştırma
 
 Python 3.10 veya üzeri gerekir.
@@ -68,6 +77,7 @@ python -m konya.takvim
 python -m konya.kiyas
 python -m konya.model          # 2024 üzerinde
 python -m konya.model --test   # 2025 testi
+python -m konya.panel_verisi   # panelin özet tablolarını yeniler
 pytest
 ```
 
