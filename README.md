@@ -4,7 +4,7 @@
 
 **Soru:** Konya'da toplu taşıma talebi hangi hatta, hangi saatte yoğunlaşıyor ve bir hafta sonrası ne kadar isabetle tahmin edilebilir?
 
-> Proje geliştirme aşamasında. Şu an veri indirme, temizleme, takvim, keşif analizi, kıyas noktası ve tahmin modeli adımları hazır.
+> Proje geliştirme aşamasında. Şu an veri indirme, temizleme, takvim, keşif analizi, kıyas noktası, tahmin modeli ve hata analizi adımları hazır.
 
 ## Öne çıkan bulgular
 
@@ -45,6 +45,14 @@ Dürüst okuma:
 - Resmî tatil ve bayramda ikisi de zayıf (yaklaşık %35).
 
 Ayrıntı: `raporlar/model_2025.csv` ve `raporlar/model_hat_2025.csv`.
+
+## Model nerede yanılıyor?
+
+[Hata analizi](notebooks/02_hata_analizi.ipynb):
+
+- 44 ve 14 numaralı hatların kayıtları 2025 içinde kesiliyor, aynı günlerde yeni numaralar başlıyor (hat değişikliği olduğu veriden çıkarım). Model eski hattı tahmin etmeye devam ediyor; toplam hatanın yaklaşık %5'i hattın hiç kayıt vermediği günlerden geliyor.
+- En kötü günlerin çoğu bayram çevresi ve bayram sonrası ara tatil; model bu günlerde fazla tahmin ediyor.
+- Aylar içinde en zoru Haziran.
 
 ## Çalıştırma
 
